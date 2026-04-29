@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    
+    <!-- SEO Meta Tags -->
+    <title>Aspire Corporation | Precision & Industrial Intelligence in Chennai</title>
+    <meta name="description" content="Elevating Chennai's corporate landscape since 2009 with precision-engineered industrial hygiene, safety gear, specialty chemicals, and specialized corporate solutions.">
+    <meta name="keywords" content="Industrial hygiene solutions Chennai, Corporate safety products Chennai, 3M distributors Chennai, Kimberly-Clark Professional distributor, Industrial chemical suppliers Chennai, Corporate apparel suppliers Chennai, Anti-skid tape suppliers, Industrial matting solutions, Corporate hygiene products">
+    <meta name="author" content="Aspire Corporation">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://aspirecorp.in/">
+    <meta property="og:title" content="Aspire Corporation | Precision & Industrial Intelligence">
+    <meta property="og:description" content="Trusted corporate solutions in Chennai. Industrial hygiene, safety, and specialized chemical solutions for over a decade.">
+    <meta property="og:image" content="https://aspirecorp.in/og-image.jpg"> <!-- Placeholder for OG Image -->
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://aspirecorp.in/">
+    <meta property="twitter:title" content="Aspire Corporation | Precision & Industrial Intelligence">
+    <meta property="twitter:description" content="Trusted corporate solutions in Chennai. Industrial hygiene, safety, and specialized chemical solutions for over a decade.">
+    <meta property="twitter:image" content="https://aspirecorp.in/twitter-image.jpg"> <!-- Placeholder for Twitter Image -->
+
+    <link rel="canonical" href="https://aspirecorp.in/">
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Roboto+Condensed:wght@300;400;700&family=Inter:wght@400;600;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Aspire Corporation",
+      "image": "https://aspirecorp.in/logo.png",
+      "@id": "",
+      "url": "https://aspirecorp.in",
+      "telephone": "+91 44 2200 4455",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Industrial Estate, Guindy",
+        "addressLocality": "Chennai",
+        "postalCode": "600032",
+        "addressRegion": "TN",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 13.0068,
+        "longitude": 80.2206
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/aspire-corporation"
+      ]
+    }
+    </script>
+
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00f0ff",
+                        "surface": "#0a0c10",
+                        "surface-container": "#151921",
+                        "surface-variant": "#1c222d",
+                        "outline": "#3d4b60",
+                        "on-surface": "#e2e8f0",
+                        "on-surface-variant": "#94a3b8",
+                        "accent": "#0066cc"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "0px"
+                    },
+                    fontFamily: {
+                        "headline": ["JetBrains Mono", "monospace"],
+                        "body": ["Roboto Condensed", "sans-serif"],
+                        "logo": ["Inter", "sans-serif"]
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply bg-surface text-on-surface overflow-x-hidden;
+            }
+        }
+        .dashboard-grid {
+            background-image: linear-gradient(var(--outline) 1px, transparent 1px), linear-gradient(90deg, var(--outline) 1px, transparent 1px);
+            background-size: 40px 40px;
+            background-color: rgba(10, 12, 16, 0.95);
+        }
+        .technical-divider {
+            @apply border-outline relative;
+        }
+        .technical-divider::before {
+            content: '';
+            @apply absolute -top-1 -left-1 w-2 h-2 bg-primary transition-all duration-300;
+        }
+        .technical-divider::after {
+            content: '';
+            @apply absolute -bottom-1 -right-1 w-2 h-2 bg-primary transition-all duration-300;
+        }
+        .technical-divider:hover::before, .technical-divider:hover::after {
+            @apply shadow-[0_0_10px_rgba(0,240,255,0.8)] scale-150;
+        }
+        .scanline {
+            background: linear-gradient(to bottom, transparent 50%, rgba(0, 240, 255, 0.05) 50%);
+            background-size: 100% 4px;
+        }
+        .glow-text {
+            text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+        }
+        .glow-box:hover {
+            box-shadow: 0 0 25px rgba(0, 240, 255, 0.15) inset, 0 0 10px rgba(0, 240, 255, 0.2);
+        }
+        
+        /* Scroll Reveal Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .reveal-left {
+            opacity: 0;
+            transform: translateX(-30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-left.active {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        .reveal-right {
+            opacity: 0;
+            transform: translateX(30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-right.active {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+        .delay-300 { transition-delay: 300ms; }
+        .delay-400 { transition-delay: 400ms; }
+    </style>
+</head>
+<body class="font-body antialiased selection:bg-primary selection:text-surface">
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 border-b border-outline bg-surface/90 backdrop-blur-md transition-all duration-300" id="navbar">
+        <div class="flex justify-between items-center max-w-[1440px] mx-auto px-6 h-16">
+            <a href="index.html" class="flex items-center gap-4 group" aria-label="Aspire Corporation Home">
+                <div class="w-8 h-8 bg-primary flex items-center justify-center group-hover:shadow-[0_0_15px_rgba(0,240,255,0.6)] transition-all">
+                    <span class="material-symbols-outlined text-surface text-xl font-bold">query_stats</span>
+                </div>
+                <div class="text-xl font-black tracking-tight text-white uppercase font-logo group-hover:text-primary transition-colors">
+                    Aspire <span class="text-primary group-hover:text-white transition-colors">Corp</span>
+                </div>
+            </a>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-1" role="navigation" aria-label="Main Navigation">
+                <a class="px-4 py-2 text-primary font-headline text-xs uppercase tracking-tighter bg-primary/10 border-b-2 border-primary" href="index.html">&nbsp;Home&nbsp;</a>
+                <a class="px-4 py-2 text-on-surface-variant hover:text-primary font-headline text-xs uppercase tracking-tighter transition-colors" href="about.html">about</a>
+                <a class="px-4 py-2 text-on-surface-variant hover:text-primary font-headline text-xs uppercase tracking-tighter transition-colors" href="products.html">products</a>
+                <a class="px-4 py-2 text-on-surface-variant hover:text-primary font-headline text-xs uppercase tracking-tighter transition-colors" href="apparel.html">apparel</a>
+                <a class="px-4 py-2 text-on-surface-variant hover:text-primary font-headline text-xs uppercase tracking-tighter transition-colors" href="industries.html">industries</a>
+            </div>
+            
+            <a href="contact.html" class="hidden md:inline-block border border-primary text-primary px-5 py-1.5 text-xs font-headline uppercase tracking-widest hover:bg-primary hover:text-surface transition-all shadow-[0_0_0_rgba(0,240,255,0)] hover:shadow-[0_0_15px_rgba(0,240,255,0.4)]">
+                Execute_Enquiry
+            </a>
+        
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-primary p-2 focus:outline-none" aria-label="Toggle Menu">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-16 left-0 w-full bg-surface/95 backdrop-blur-md border-b border-outline flex-col font-headline text-xs uppercase tracking-widest shadow-2xl">
+            <a href="index.html" class="block px-6 py-4 text-on-surface border-b border-outline/30 hover:bg-surface-variant hover:text-primary">Home</a>
+            <a href="about.html" class="block px-6 py-4 text-on-surface border-b border-outline/30 hover:bg-surface-variant hover:text-primary">About</a>
+            <a href="products.html" class="block px-6 py-4 text-on-surface border-b border-outline/30 hover:bg-surface-variant hover:text-primary">Products</a>
+            <a href="apparel.html" class="block px-6 py-4 text-on-surface border-b border-outline/30 hover:bg-surface-variant hover:text-primary">Apparel</a>
+            <a href="industries.html" class="block px-6 py-4 text-on-surface border-b border-outline/30 hover:bg-surface-variant hover:text-primary">Industries</a>
+            <a href="contact.html" class="block px-6 py-4 text-primary bg-primary/10 border-b border-outline/30 hover:bg-primary/20">Execute_Enquiry</a>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main>
+        <!-- Hero Section -->
+        <header class="relative min-h-[100svh] flex items-center pt-16 overflow-hidden dashboard-grid">
+            <div class="absolute inset-0 z-0 opacity-30 scanline"></div>
+            
+            <!-- Animated Background Grid Lines -->
+            <div class="absolute inset-0 z-0 opacity-20 pointer-events-none">
+                <div class="absolute h-full w-[1px] bg-primary/30 left-[20%] animate-pulse"></div>
+                <div class="absolute h-full w-[1px] bg-primary/30 right-[30%] animate-pulse delay-700"></div>
+                <div class="absolute w-full h-[1px] bg-primary/30 top-[40%] animate-pulse delay-300"></div>
+            </div>
+
+            <div class="absolute right-0 top-0 w-full md:w-1/2 h-full border-l-0 md:border-l opacity-30 md:opacity-100 border-outline/30 flex items-center justify-center pointer-events-none">
+                <div class="w-[300px] h-[300px] sm:w-[400px] sm:h-[400px] md:w-[600px] md:h-[600px] border border-primary/20 rounded-full flex items-center justify-center animate-pulse-slow">
+                    <div class="w-[200px] h-[200px] sm:w-[300px] sm:h-[300px] md:w-[400px] md:h-[400px] border border-primary/40 rounded-full flex items-center justify-center relative">
+                        <!-- Abstract Data Visualization Image -->
+                        <!-- Placeholder Dimensions: 400x400 -->
+                        <img alt="Data Visualization Overlay" class="w-full h-full object-contain opacity-60 mix-blend-screen grayscale contrast-150 animate-float" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQXxLu1rU-K4wUFRbtnMfjxYMLRZ73ft7KS37gp3NXvH9fhYGRI7bw5P9U5uR6z-LQbc4e9IF6x7B0t7BGEGRn6iNlyBllbupR1fdwJgpxNOgKgWVNnb1nCQ7kNwGtkU2AaeQMk76GLgNZbsLWSFRnYuz_S-ZSaPCinvySSpAdK2VQaCrRBz2eVzf2nY1ICnb8-Rg_Mn7vutcD-DaPE6AZnBXOZUHAbTrU2IcVS7zimpUGvEClXx-ZzvvWjK-QazPJf1hE2xNsYJY" width="400" height="400" loading="eager">
+                        <div class="absolute inset-0 rounded-full shadow-[0_0_50px_rgba(0,240,255,0.1)]"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative z-10 max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12 w-full">
+                <div class="max-w-3xl technical-divider border-l-4 p-8 bg-surface/50 backdrop-blur-sm reveal-left">
+                    <span class="inline-block px-3 py-1 mb-6 text-primary border border-primary text-[10px] font-headline tracking-[0.3em] uppercase bg-primary/5 hover:bg-primary/10 transition-colors cursor-default">Node_EST_2009</span>
+                    <h1 class="text-4xl md:text-6xl lg:text-7xl font-headline font-bold text-white leading-[0.9] mb-8 uppercase">
+                        Trusted Corporate <br><span class="text-primary glow-text">Solutions Since 2009</span>
+                    </h1>
+                    <p class="text-lg text-on-surface-variant leading-relaxed mb-10 max-w-xl font-light border-l border-outline pl-6 italic">
+                        Serving Chennai’s corporate sector with premium hygiene, safety, industrial, and customized apparel solutions.
+                    </p>
+                    <div class="flex flex-wrap gap-4 font-headline">
+                        <a href="products.html" class="inline-block bg-primary text-surface px-8 py-4 font-bold uppercase tracking-wider text-sm hover:brightness-110 hover:shadow-[0_0_20px_rgba(0,240,255,0.4)] transition-all">View Solutions</a>
+                        <a href="contact.html" class="hidden md:inline-block border border-outline text-white px-8 py-4 font-bold uppercase tracking-wider text-sm hover:border-primary hover:text-primary transition-all bg-surface/50">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Trust Strip Section -->
+        <section class="bg-surface-variant py-6 border-y border-outline relative z-20">
+            <div class="max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12">
+                <div class="flex flex-wrap items-center justify-between gap-8 font-headline text-[10px] tracking-[0.2em] uppercase reveal">
+                    <div class="flex items-center gap-3 text-on-surface hover:text-primary transition-colors cursor-default">
+                        <span class="w-2 h-2 bg-primary animate-pulse"></span> Authorized 3M Dealer
+                    </div>
+                    <div class="flex items-center gap-3 text-on-surface hover:text-primary transition-colors cursor-default">
+                        <span class="w-2 h-2 bg-primary animate-pulse delay-100"></span> Kimberly-Clark Professional Distributor
+                    </div>
+                    <div class="flex items-center gap-3 text-on-surface hover:text-primary transition-colors cursor-default">
+                        <span class="w-2 h-2 bg-primary animate-pulse delay-200"></span> Deepak Fertilizers Distributor
+                    </div>
+                    <div class="text-primary font-bold opacity-100 border-l border-outline pl-8 glow-text">STATUS: GLOBAL_NETWORK_ACTIVE</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Preview Section -->
+        <section class="py-24 bg-surface border-b border-outline overflow-hidden">
+            <div class="max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-0 border border-outline group hover:border-primary/50 transition-colors duration-500">
+                    <div class="lg:col-span-7 bg-surface-container border-r border-outline p-1 overflow-hidden">
+                        <div class="relative aspect-[16/9] overflow-hidden grayscale contrast-150 reveal-left">
+                            <!-- Industrial Precision Image -->
+                            <!-- Placeholder Dimensions: 800x450 -->
+                            <img alt="Industrial Precision Manufacturing" class="w-full h-full object-cover opacity-50 group-hover:scale-105 group-hover:opacity-70 transition-all duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_UyhgKaekmacrCc41KYCC2bVi99Sg_SlcQ4eJobTxeiXiAeVaxUHG8CM8tHENxCS6mW5XxTQrhiKrhXLiGFoXYYv3rViqfZnk-JZNqyx1eZcWNjmdIqx8D32NcHV3ToEG_iROxyh2EOY_Hka-_vnqsX-Yl0ur5njlaRJYt7_irZL0L0pI_7sz6JrcUsQN_xbSgf2XKvR4b3GmC3sv1gvNl5G4hRg-sya_z7GyIdJyutBlAD0wDUW8a8Q6aPEqsES0UzLrPOO8FxM" width="800" height="450" loading="lazy">
+                            <div class="absolute inset-0 bg-primary/10 mix-blend-overlay"></div>
+                            <div class="absolute top-4 left-4 font-headline text-[10px] text-primary bg-surface/80 px-2 py-1 border border-primary backdrop-blur-sm">CAM_01 // PRECISION_MODULE</div>
+                            
+                            <!-- Scanning line animation overlay -->
+                            <div class="absolute inset-0 bg-gradient-to-b from-transparent via-primary/20 to-transparent h-[10%] w-full animate-[float_4s_ease-in-out_infinite] mix-blend-overlay pointer-events-none"></div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 p-8 md:p-12 flex flex-col justify-center reveal-right delay-200">
+                        <div class="font-headline text-[10px] text-primary mb-2 tracking-widest uppercase">// MODULE_02_HISTORY</div>
+                        <h2 class="text-3xl md:text-4xl font-headline font-bold text-white mb-6 leading-tight uppercase">A Legacy of Industrial Precision</h2>
+                        <p class="text-on-surface-variant text-lg leading-relaxed mb-8 font-light italic">
+                            Aspire Corporation has been in business since 2009, serving the Chennai corporate sector with high quality industrial and corporate solutions. We have built a reputation for outstanding customer service, high customer retention, reliable supply and support, and long-term corporate relationships.
+                        </p>
+                        <div class="grid grid-cols-1 gap-4 mb-10">
+                            <div class="flex items-center gap-4 p-4 border border-outline bg-surface-container/50 hover:bg-surface-variant hover:border-primary/50 transition-all glow-box">
+                                <span class="material-symbols-outlined text-primary">data_object</span>
+                                <span class="font-headline text-xs tracking-tight uppercase">Authorized Distribution Network</span>
+                            </div>
+                            <div class="flex items-center gap-4 p-4 border border-outline bg-surface-container/50 hover:bg-surface-variant hover:border-primary/50 transition-all glow-box delay-100">
+                                <span class="material-symbols-outlined text-primary">verified</span>
+                                <span class="font-headline text-xs tracking-tight uppercase">End-to-End Compliance Standards</span>
+                            </div>
+                            <div class="flex items-center gap-4 p-4 border border-outline bg-surface-container/50 hover:bg-surface-variant hover:border-primary/50 transition-all glow-box delay-200">
+                                <span class="material-symbols-outlined text-primary">inventory_2</span>
+                                <span class="font-headline text-xs tracking-tight uppercase">Strategic Inventory Management</span>
+                            </div>
+                        </div>
+                        <a href="about.html" class="text-primary font-headline font-bold uppercase tracking-widest text-xs flex items-center gap-3 hover:gap-5 transition-all w-fit group">
+                            READ_LOGS <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Competencies Section -->
+        <section class="py-24 bg-surface-container dashboard-grid border-b border-outline relative">
+            <!-- Decorative corner pieces -->
+            <div class="absolute top-0 left-0 w-8 h-8 border-t-2 border-l-2 border-primary/50 m-4"></div>
+            <div class="absolute top-0 right-0 w-8 h-8 border-t-2 border-r-2 border-primary/50 m-4"></div>
+
+            <div class="max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12">
+                <div class="mb-16 border-l-4 border-primary pl-8 reveal">
+                    <div class="font-headline text-[10px] text-primary mb-1 uppercase tracking-widest">// CORE_CAPABILITIES</div>
+                    <h2 class="text-3xl md:text-4xl font-headline font-bold text-white uppercase">Core Competencies</h2>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Card 1 -->
+                    <a href="products.html#hygiene" class="group relative overflow-hidden bg-surface border border-outline hover:border-primary transition-colors reveal">
+                        <div class="h-48 grayscale contrast-125 brightness-50 border-b border-outline overflow-hidden">
+                            <!-- Hygiene Image -->
+                            <!-- Placeholder Dimensions: 400x300 -->
+                            <img alt="Corporate Hygiene Solutions" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-70 group-hover:opacity-100" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtL9VBEnB3LhFkodlmfttRk15hJdkgGfS86RboO_7p4T09hy7oSFhDC0uQB_CcYXDtbPQ7EJsQAvoo3-j0orcXynBXBX_eLlNjJKTbj4SbmNhNpnCijAoLMh9ba0-zKQSYHy-d4L6EOVcms7wbw9b674pY-mUr6DHEq55rFsgA8tKP7y-FZ8UK8RrLW0yE9eTHAyRK6mJAZh7F5HkC3GFLR-vBh_DqjPHA3XA8LKlASWQ0mmYAFoU56duLLK_8qnhqnbBjv7h4-60" width="400" height="300" loading="lazy">
+                        </div>
+                        <div class="p-8 relative z-10 bg-surface group-hover:bg-surface/90 transition-colors">
+                            <span class="material-symbols-outlined text-primary text-3xl mb-4 group-hover:scale-110 transition-transform">sanitizer</span>
+                            <h3 class="text-white text-xl font-headline font-bold mb-4 uppercase">Hygiene Solutions</h3>
+                            <p class="text-on-surface-variant text-sm font-light leading-relaxed">Professional hygiene systems for corporate, healthcare, hospitality, and industrial environments.</p>
+                        </div>
+                        <div class="absolute bottom-0 left-0 w-full h-1 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform origin-left z-20 shadow-[0_-5px_15px_rgba(0,240,255,0.5)]"></div>
+                    </a>
+
+                    <!-- Card 2 -->
+                    <a href="products.html#safety" class="group relative overflow-hidden bg-surface border border-outline hover:border-primary transition-colors reveal delay-100">
+                        <div class="h-48 grayscale contrast-125 brightness-50 border-b border-outline overflow-hidden">
+                            <!-- Safety Image -->
+                            <!-- Placeholder Dimensions: 400x300 -->
+                            <img alt="Industrial Safety Products" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-70 group-hover:opacity-100" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzpLaKlNVWM6Ixdfg75UHTMLL5TPO3XnA9vJmbvTJHUCiF6nC309UwTSD4IUcllz8xXObm0Oh7HGdzIcWqyAiWivuVZttBhgkeuS5SRKpWNUJv6muoX8LZly6vv-K3sKYH_MEztB-KCUHnz98IEnK1RJSmo0pfutN7-u0yrfQ1SjNzlIO5FBHza_4NpMKKPRF6KRmyNVJz5U_0KkinRtJC7AdhZGq3iAP4RKw_3nXoil-9n126wSkU4RNr5I_DAvzg5ZIyp99Ab2Y" width="400" height="300" loading="lazy">
+                        </div>
+                        <div class="p-8 relative z-10 bg-surface group-hover:bg-surface/90 transition-colors">
+                            <span class="material-symbols-outlined text-primary text-3xl mb-4 group-hover:scale-110 transition-transform">engineering</span>
+                            <h3 class="text-white text-xl font-headline font-bold mb-4 uppercase">Safety Products</h3>
+                            <p class="text-on-surface-variant text-sm font-light leading-relaxed">Industrial safety and anti-skid solutions designed for workplace protection and operational safety.</p>
+                        </div>
+                        <div class="absolute bottom-0 left-0 w-full h-1 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform origin-left z-20 shadow-[0_-5px_15px_rgba(0,240,255,0.5)]"></div>
+                    </a>
+
+                    <!-- Card 3 -->
+                    <a href="products.html#chemicals" class="group relative overflow-hidden bg-surface border border-outline hover:border-primary transition-colors reveal delay-200">
+                        <div class="h-48 grayscale contrast-125 brightness-50 border-b border-outline overflow-hidden">
+                            <!-- Chemicals Image -->
+                            <!-- Placeholder Dimensions: 400x300 -->
+                            <img alt="Specialty Industrial Chemicals" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-70 group-hover:opacity-100" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUhgPgxNofgxOZz3QXtm_K27o8MNVDKAk6-ELTfGZ9f7ryvL7yq_t_iPcSGZqN2QZscXsywSWBImOswZ62hCbWm3YGlb98bGrcqHCh5vpwZ-BVLqfxSUsQvPTW9mzH_5XXnfFBTmU-20QOKOt6QJHYRKe4pqNzhYezYu3RGTJyGzRB4zNa3an4iWo6koB4xhV1vehCq9KNZo_TnV-Cs3pRFW6earT4PudDGzZIXOSR-WmRZzPQqpd1Y6CU9HfxEfpFHEHEpV4HPbQ" width="400" height="300" loading="lazy">
+                        </div>
+                        <div class="p-8 relative z-10 bg-surface group-hover:bg-surface/90 transition-colors">
+                            <span class="material-symbols-outlined text-primary text-3xl mb-4 group-hover:scale-110 transition-transform">science</span>
+                            <h3 class="text-white text-xl font-headline font-bold mb-4 uppercase">Specialty Chemicals</h3>
+                            <p class="text-on-surface-variant text-sm font-light leading-relaxed">Reliable specialty chemical supply solutions for industrial and manufacturing sectors.</p>
+                        </div>
+                        <div class="absolute bottom-0 left-0 w-full h-1 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform origin-left z-20 shadow-[0_-5px_15px_rgba(0,240,255,0.5)]"></div>
+                    </a>
+
+                    <!-- Card 4 -->
+                    <a href="apparel.html" class="group relative overflow-hidden bg-surface border border-outline hover:border-primary transition-colors reveal delay-300">
+                        <div class="h-48 grayscale contrast-125 brightness-50 border-b border-outline overflow-hidden">
+                            <!-- Apparel Image -->
+                            <!-- Placeholder Dimensions: 400x300 -->
+                            <img alt="Corporate Customized Apparel" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-70 group-hover:opacity-100" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBg3QJn_hgHLcEx8a-brtfI84DmW0cn8FQQVwUczAZIphx7TvRWVC0ZXMU8kkQa8EBqaD1O7hN-PgtC3rpWkMK1iyTQ3DUid9g1AXKgEIMWeU8_Ely__k1Eo-Dvcp2616pf4p98BEOfY_nyR-6cE4rYt7dsHvdiapNYI1NgQEHvgMH5c65w-oqd6QtOtn6F0uyiqM1SzW8zwxZ-facp3AXgnuk4m2MOXcfhg5OkQq0X4QSy9ls4TNFqhI0NVUHshvuQB1BXscuM5Ms" width="400" height="300" loading="lazy">
+                        </div>
+                        <div class="p-8 relative z-10 bg-surface group-hover:bg-surface/90 transition-colors">
+                            <span class="material-symbols-outlined text-primary text-3xl mb-4 group-hover:scale-110 transition-transform">apparel</span>
+                            <h3 class="text-white text-xl font-headline font-bold mb-4 uppercase">Custom Apparel</h3>
+                            <p class="text-on-surface-variant text-sm font-light leading-relaxed">Corporate apparel and uniform solutions with customized branding options.</p>
+                        </div>
+                        <div class="absolute bottom-0 left-0 w-full h-1 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform origin-left z-20 shadow-[0_-5px_15px_rgba(0,240,255,0.5)]"></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Industries Served Ecosystem Section -->
+        <section class="py-24 bg-surface border-b border-outline">
+            <div class="max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12">
+                <div class="text-center mb-20 reveal">
+                    <span class="text-primary font-headline tracking-[0.4em] text-[10px] uppercase">// ECOSYSTEM_MAP</span>
+                    <h2 class="text-3xl md:text-4xl font-headline font-bold text-white mt-4 uppercase">Industries Served</h2>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-5 gap-[1px] border border-outline bg-outline">
+                    <a href="industries.html#hotels" class="p-8 md:p-12 bg-surface hover:bg-surface-variant transition-all duration-300 group text-center border-none relative overflow-hidden reveal">
+                        <div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-primary group-hover:scale-110 transition-all mb-6 block relative z-10">hotel</span>
+                        <h3 class="font-headline font-bold text-sm text-white uppercase tracking-widest relative z-10">Hotels</h3>
+                    </a>
+                    
+                    <a href="industries.html#hospitals" class="p-8 md:p-12 bg-surface hover:bg-surface-variant transition-all duration-300 group text-center border-none relative overflow-hidden reveal delay-100">
+                        <div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-primary group-hover:scale-110 transition-all mb-6 block relative z-10">medical_services</span>
+                        <h3 class="font-headline font-bold text-sm text-white uppercase tracking-widest relative z-10">Hospitals</h3>
+                    </a>
+                    
+                    <a href="industries.html#it" class="p-8 md:p-12 bg-surface hover:bg-surface-variant transition-all duration-300 group text-center border-none relative overflow-hidden reveal delay-200">
+                        <div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-primary group-hover:scale-110 transition-all mb-6 block relative z-10">computer</span>
+                        <h3 class="font-headline font-bold text-sm text-white uppercase tracking-widest relative z-10">IT/ITES</h3>
+                    </a>
+                    
+                    <a href="industries.html#manufacturing" class="p-8 md:p-12 bg-surface hover:bg-surface-variant transition-all duration-300 group text-center border-none relative overflow-hidden reveal delay-300">
+                        <div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-primary group-hover:scale-110 transition-all mb-6 block relative z-10">factory</span>
+                        <h3 class="font-headline font-bold text-sm text-white uppercase tracking-widest relative z-10">Manufacturing</h3>
+                    </a>
+                    
+                    <a href="industries.html#retail" class="p-8 md:p-12 bg-surface hover:bg-surface-variant transition-all duration-300 group text-center border-none col-span-2 md:col-span-1 relative overflow-hidden reveal delay-400">
+                        <div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-primary group-hover:scale-110 transition-all mb-6 block relative z-10">shopping_bag</span>
+                        <h3 class="font-headline font-bold text-sm text-white uppercase tracking-widest relative z-10">Retail</h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="py-24 relative overflow-hidden dashboard-grid">
+            <div class="absolute inset-0 bg-primary/5 opacity-50 scanline"></div>
+            
+            <div class="relative z-10 max-w-5xl mx-auto px-6 md:px-8 lg:px-12 text-center technical-divider border border-outline py-16 bg-surface/80 backdrop-blur-md reveal shadow-[0_0_50px_rgba(0,0,0,0.5)]">
+                <h2 class="text-4xl md:text-5xl font-headline font-bold text-white mb-8 uppercase leading-tight">Ready to Optimize Your <br>Corporate Infrastructure?</h2>
+                <p class="text-on-surface-variant text-xl mb-12 max-w-2xl mx-auto font-light italic">
+                    Consult with our industry specialists today for a customized procurement strategy designed for scale and reliability.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-6 font-headline">
+                    <a href="contact.html" class="hidden md:inline-block bg-primary text-surface px-8 lg:px-12 py-5 font-bold uppercase tracking-wider text-sm hover:brightness-110 shadow-[0_0_20px_rgba(0,240,255,0.3)] hover:shadow-[0_0_30px_rgba(0,240,255,0.6)] transition-all">Request a Consultation</a>
+                    <a href="products.html" class="border border-outline text-white px-8 lg:px-12 py-5 font-bold uppercase tracking-wider text-sm hover:border-primary hover:text-primary transition-all bg-surface/50">Get Product Information</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full py-16 bg-surface border-t-2 border-primary font-body text-sm leading-relaxed relative">
+        <!-- Glow top border -->
+        <div class="absolute top-0 left-0 w-full h-[2px] bg-primary shadow-[0_0_15px_rgba(0,240,255,0.8)]"></div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12 relative z-10">
+            <div class="md:col-span-1">
+                <div class="text-xl font-black text-white uppercase font-logo mb-6">
+                    Aspire <span class="text-primary">Corp</span>
+                </div>
+                <p class="text-on-surface-variant mb-6 font-light">
+                    Professional grade industrial solutions and corporate hygiene systems since 2009. Precision-driven excellence based in Chennai.
+                </p>
+                <div class="flex gap-6">
+                    <a href="#" aria-label="LinkedIn" class="material-symbols-outlined text-primary text-xl hover:text-white hover:shadow-[0_0_10px_rgba(0,240,255,0.5)] transition-all rounded-full">hub</a>
+                    <a href="#" aria-label="Certifications" class="material-symbols-outlined text-primary text-xl hover:text-white hover:shadow-[0_0_10px_rgba(0,240,255,0.5)] transition-all rounded-full">verified_user</a>
+                    <a href="#" aria-label="Global Network" class="material-symbols-outlined text-primary text-xl hover:text-white hover:shadow-[0_0_10px_rgba(0,240,255,0.5)] transition-all rounded-full">public</a>
+                </div>
+            </div>
+            
+            <div>
+                <h4 class="font-headline font-bold text-primary uppercase tracking-[0.2em] text-[10px] mb-8">// QUICK_LINKS</h4>
+                <nav aria-label="Footer Quick Links">
+                    <ul class="space-y-4 font-headline text-xs tracking-tight">
+                        <li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2 group" href="index.html"><span class="opacity-0 group-hover:opacity-100 text-primary transition-opacity">></span> [ Home ]</a></li>
+                        <li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2 group" href="about.html"><span class="opacity-0 group-hover:opacity-100 text-primary transition-opacity">></span> [ About ]</a></li>
+                        <li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2 group" href="products.html"><span class="opacity-0 group-hover:opacity-100 text-primary transition-opacity">></span> [ Products ]</a></li>
+                        <li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2 group" href="apparel.html"><span class="opacity-0 group-hover:opacity-100 text-primary transition-opacity">></span> [ Apparel ]</a></li>
+                        <li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2 group" href="industries.html"><span class="opacity-0 group-hover:opacity-100 text-primary transition-opacity">></span> [ Industries ]</a></li>
+                    </ul>
+                </nav>
+            </div>
+            
+            <div>
+                <h4 class="font-headline font-bold text-primary uppercase tracking-[0.2em] text-[10px] mb-8">// LEGAL_DOCS</h4>
+                <nav aria-label="Footer Legal Links">
+                    <ul class="space-y-4 font-headline text-xs tracking-tight">
+                        <li><a class="text-on-surface-variant hover:text-primary transition-all" href="#">Privacy_Policy</a></li>
+                        <li><a class="text-on-surface-variant hover:text-primary transition-all" href="#">Terms_of_Service</a></li>
+                        <li><a class="text-on-surface-variant hover:text-primary transition-all" href="#">Compliance_Docs</a></li>
+                        <li><a class="text-on-surface-variant hover:text-primary transition-all" href="contact.html">Support_Portal</a></li>
+                    </ul>
+                </nav>
+            </div>
+            
+            <div>
+                <h4 class="font-headline font-bold text-primary uppercase tracking-[0.2em] text-[10px] mb-8">// HQ_LOC_DATA</h4>
+                <address class="text-on-surface-variant not-italic font-light">
+                    No 15, Chetty Street<br>Kil Ayanambakkam<br>Chennai – 600095<br>
+                    <br>
+                    <a href="tel:9500053079" class="text-white font-headline text-[10px] hover:text-primary transition-colors block mb-1">P_PH: 9500053079</a>
+                    <a href="mailto:support@customapparel.in" class="text-white font-headline text-[10px] hover:text-primary transition-colors block">E_ML: support@customapparel.in</a>
+                </address>
+            </div>
+        </div>
+        
+        <div class="max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12 pt-12 mt-12 border-t border-outline flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] font-headline text-on-surface-variant tracking-widest uppercase relative z-10">
+            <p>© 2024 Aspire Corporation. Since 2009. Precision in Industry.</p>
+            <p>SYSTEM_VERSION: 2.0.0 // DESIGNED_FOR_EXCELLENCE</p>
+        </div>
+    </footer>
+
+    <!-- Scripts for Interactions -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Scroll Reveal Animation via Intersection Observer
+            const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+            
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target); // Run once
+                    }
+                });
+            }, {
+                root: null,
+                threshold: 0.1,
+                rootMargin: "0px 0px -50px 0px"
+            });
+
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            // Navbar scroll effect
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('shadow-[0_4px_30px_rgba(0,0,0,0.5)]');
+                    navbar.classList.replace('bg-surface/90', 'bg-surface/95');
+                } else {
+                    navbar.classList.remove('shadow-[0_4px_30px_rgba(0,0,0,0.5)]');
+                    navbar.classList.replace('bg-surface/95', 'bg-surface/90');
+                }
+            });
+        
+            // Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    if (mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.remove('hidden');
+                        mobileMenu.classList.add('flex');
+                        mobileMenuBtn.innerHTML = '<span class="material-symbols-outlined text-3xl">close</span>';
+                    } else {
+                        mobileMenu.classList.add('hidden');
+                        mobileMenu.classList.remove('flex');
+                        mobileMenuBtn.innerHTML = '<span class="material-symbols-outlined text-3xl">menu</span>';
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

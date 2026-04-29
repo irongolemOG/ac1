@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    
+    <title>Corporate Apparel | Aspire Corporation Chennai</title>
+    <meta name="description" content="Customized corporate apparel and uniforms. Premium T-Shirts, Formal Shirts, Caps, and Hoodies designed for industrial and corporate identity.">
+    <meta name="keywords" content="Corporate apparel Chennai, Custom uniforms, Bulk t-shirt printing, Corporate branding clothing, Industrial workwear">
+    
+    <link rel="canonical" href="https://aspirecorp.in/apparel.html">
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Roboto+Condensed:wght@300;400;700&family=Inter:wght@400;600;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00f0ff",
+                        "surface": "#0a0c10",
+                        "surface-container": "#151921",
+                        "surface-variant": "#1c222d",
+                        "outline": "#3d4b60",
+                        "on-surface": "#e2e8f0",
+                        "on-surface-variant": "#94a3b8"
+                    },
+                    borderRadius: { "DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "0px" },
+                    fontFamily: {
+                        "headline": ["JetBrains Mono", "monospace"],
+                        "body": ["Roboto Condensed", "sans-serif"],
+                        "logo": ["Inter", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer base { body { @apply bg-surface text-on-surface overflow-x-hidden; } }
+        .dashboard-grid { background-image: linear-gradient(var(--outline) 1px, transparent 1px), linear-gradient(90deg, var(--outline) 1px, transparent 1px); background-size: 40px 40px; background-color: rgba(10, 12, 16, 0.95); }
+        .scanline { background: linear-gradient(to bottom, transparent 50%, rgba(0, 240, 255, 0.05) 50%); background-size: 100% 4px; }
+        .glow-text { text-shadow: 0 0 10px rgba(0, 240, 255, 0.5); }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        /* Softer lines for apparel */
+        .apparel-card { @apply border border-outline bg-surface-variant/50 backdrop-blur-sm hover:border-primary/50 transition-all duration-300; }
+    </style>
+</head>
+<body class="font-body antialiased selection:bg-primary selection:text-surface">
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 border-b border-outline bg-surface/90 backdrop-blur-md transition-all duration-300" id="navbar">
+        <div class="flex justify-between items-center max-w-[1440px] mx-auto px-6 h-16">
+            <a href="index.html" class="flex items-center gap-4 group">
+                <div class="w-8 h-8 bg-primary flex items-center justify-center group-hover:shadow-[0_0_15px_rgba(0,240,255,0.6)] transition-all">
+                    <span class="material-symbols-outlined text-surface text-xl font-bold">query_stats</span>
+                </div>
+                <div class="text-xl font-black tracking-tight text-white uppercase font-logo">
+                    Aspire <span class="text-primary">Corp</span>
+                </div>
+            </a>
+            <div class="hidden md:flex items-center space-x-1">
+                <a class="px-4 py-2 text-on-surface-variant hover:text-primary font-headline text-xs uppercase tracking-tighter transition-colors" href="index.html">Home</a>
+                <a class="px-4 py-2 text-on-surface-variant hover:text-primary font-headline text-xs uppercase tracking-tighter transition-colors" href="about.html">about</a>
+                <a class="px-4 py-2 text-on-surface-variant hover:text-primary font-headline text-xs uppercase tracking-tighter transition-colors" href="products.html">products</a>
+                <a class="px-4 py-2 text-primary font-headline text-xs uppercase tracking-tighter bg-primary/10 border-b-2 border-primary" href="apparel.html">&nbsp;apparel&nbsp;</a>
+                <a class="px-4 py-2 text-on-surface-variant hover:text-primary font-headline text-xs uppercase tracking-tighter transition-colors" href="industries.html">industries</a>
+            </div>
+            <a href="contact.html" class="hidden md:inline-block border border-primary text-primary px-5 py-1.5 text-xs font-headline uppercase tracking-widest hover:bg-primary hover:text-surface transition-all">
+                Execute_Enquiry
+            </a>
+        
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-primary p-2 focus:outline-none" aria-label="Toggle Menu">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-16 left-0 w-full bg-surface/95 backdrop-blur-md border-b border-outline flex-col font-headline text-xs uppercase tracking-widest shadow-2xl">
+            <a href="index.html" class="block px-6 py-4 text-on-surface border-b border-outline/30 hover:bg-surface-variant hover:text-primary">Home</a>
+            <a href="about.html" class="block px-6 py-4 text-on-surface border-b border-outline/30 hover:bg-surface-variant hover:text-primary">About</a>
+            <a href="products.html" class="block px-6 py-4 text-on-surface border-b border-outline/30 hover:bg-surface-variant hover:text-primary">Products</a>
+            <a href="apparel.html" class="block px-6 py-4 text-on-surface border-b border-outline/30 hover:bg-surface-variant hover:text-primary">Apparel</a>
+            <a href="industries.html" class="block px-6 py-4 text-on-surface border-b border-outline/30 hover:bg-surface-variant hover:text-primary">Industries</a>
+            <a href="contact.html" class="block px-6 py-4 text-primary bg-primary/10 border-b border-outline/30 hover:bg-primary/20">Execute_Enquiry</a>
+        </div>
+    </nav>
+
+    <main class="pt-16">
+        <!-- Hero Section -->
+        <header class="relative py-24 overflow-hidden bg-surface-container border-b border-outline text-center">
+            <div class="absolute inset-0 z-0 opacity-10 scanline"></div> <!-- Softer scanline -->
+            <div class="relative z-10 max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12">
+                <span class="inline-block px-3 py-1 mb-6 text-primary border border-primary text-[10px] font-headline tracking-[0.3em] uppercase bg-primary/5 reveal">
+                    // APPAREL_DIVISION
+                </span>
+                <h1 class="text-3xl md:text-5xl lg:text-6xl font-headline font-bold text-white mb-6 uppercase reveal" style="transition-delay: 100ms;">
+                    Customized Corporate <span class="text-primary glow-text">Apparel Solutions</span>
+                </h1>
+                <p class="text-xl text-on-surface-variant max-w-2xl mx-auto font-light italic reveal" style="transition-delay: 200ms;">
+                    Premium customized apparel and branding solutions for businesses and corporate teams.
+                </p>
+            </div>
+        </header>
+
+        <!-- Apparel Categories -->
+        <section class="py-24 bg-surface border-b border-outline relative">
+            <div class="max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12">
+                <div class="text-center mb-16 reveal">
+                    <span class="text-primary font-headline tracking-[0.4em] text-[10px] uppercase">// BRANDING_SYSTEM</span>
+                    <h2 class="text-3xl font-headline font-bold text-white mt-4 uppercase">Garment Configuration</h2>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+                    <div class="apparel-card p-6 text-center group reveal">
+                        <span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-primary transition-colors mb-4">apparel</span>
+                        <h3 class="font-headline font-bold text-sm text-white uppercase tracking-widest mb-2">T-Shirts</h3>
+                        <p class="text-xs text-on-surface-variant">Premium T-Shirts</p>
+                    </div>
+                    <div class="apparel-card p-6 text-center group reveal" style="transition-delay: 100ms;">
+                        <span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-primary transition-colors mb-4">styler</span>
+                        <h3 class="font-headline font-bold text-sm text-white uppercase tracking-widest mb-2">Formal Shirts</h3>
+                        <p class="text-xs text-on-surface-variant">Formal Corporate Shirts</p>
+                    </div>
+                    <div class="apparel-card p-6 text-center group reveal" style="transition-delay: 200ms;">
+                        <span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-primary transition-colors mb-4">dry_cleaning</span>
+                        <h3 class="font-headline font-bold text-sm text-white uppercase tracking-widest mb-2">Uniforms</h3>
+                        <p class="text-xs text-on-surface-variant">Corporate Uniforms</p>
+                    </div>
+                    <div class="apparel-card p-6 text-center group reveal" style="transition-delay: 300ms;">
+                        <span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-primary transition-colors mb-4">checkroom</span>
+                        <h3 class="font-headline font-bold text-sm text-white uppercase tracking-widest mb-2">Hoodies</h3>
+                        <p class="text-xs text-on-surface-variant">Branded Hoodies</p>
+                    </div>
+                    <div class="apparel-card p-6 text-center group reveal col-span-2 lg:col-span-1" style="transition-delay: 400ms;">
+                        <span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-primary transition-colors mb-4">face</span>
+                        <h3 class="font-headline font-bold text-sm text-white uppercase tracking-widest mb-2">Caps & Accs</h3>
+                        <p class="text-xs text-on-surface-variant">Custom Caps</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Custom Printing Workflow -->
+        <section class="py-24 bg-surface-container dashboard-grid border-b border-outline">
+            <div class="max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12">
+                <div class="grid md:grid-cols-2 gap-16 items-center">
+                    <div class="reveal">
+                        <div class="font-headline text-[10px] text-primary mb-4 tracking-widest uppercase">// CUSTOMIZATION_PIPELINE</div>
+                        <h2 class="text-3xl font-headline font-bold text-white mb-6 uppercase">Precision Branding</h2>
+                        <p class="text-on-surface-variant font-light mb-8">We utilize state-of-the-art transfer and embroidery technologies to ensure your corporate logo is rendered with absolute fidelity on any fabric.</p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex gap-4 items-start">
+                                <span class="material-symbols-outlined text-primary mt-1">format_paint</span>
+                                <div>
+                                    <h4 class="text-white font-headline text-sm font-bold uppercase mb-1">Screen Printing</h4>
+                                    <p class="text-xs text-on-surface-variant">Bulk apparel supply and corporate branding services.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 items-start">
+                                <span class="material-symbols-outlined text-primary mt-1">gesture</span>
+                                <div>
+                                    <h4 class="text-white font-headline text-sm font-bold uppercase mb-1">Computerized Embroidery</h4>
+                                    <p class="text-xs text-on-surface-variant">Custom logo printing and embroidered team apparel solutions.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 items-start">
+                                <span class="material-symbols-outlined text-primary mt-1">layers</span>
+                                <div>
+                                    <h4 class="text-white font-headline text-sm font-bold uppercase mb-1">DTF / Sublimation</h4>
+                                    <p class="text-xs text-on-surface-variant">High-resolution, full-color transfers for complex designs.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 gap-4 reveal delay-100">
+                        <div class="aspect-square border border-outline bg-surface relative group overflow-hidden">
+                            <!-- Placeholder: 300x300 -->
+                            <div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                            <div class="w-full h-full flex flex-col items-center justify-center grayscale group-hover:grayscale-0 transition-all p-4 text-center">
+                                <span class="material-symbols-outlined text-4xl text-outline mb-2">inventory_2</span>
+                                <span class="text-[10px] font-headline text-on-surface-variant">BULK_PROCUREMENT</span>
+                            </div>
+                        </div>
+                        <div class="aspect-square border border-outline bg-surface relative group overflow-hidden mt-8">
+                            <div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                            <div class="w-full h-full flex flex-col items-center justify-center grayscale group-hover:grayscale-0 transition-all p-4 text-center">
+                                <span class="material-symbols-outlined text-4xl text-outline mb-2">design_services</span>
+                                <span class="text-[10px] font-headline text-on-surface-variant">DESIGN_VERIFICATION</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="py-24 bg-surface-variant text-center px-6 reveal">
+            <h2 class="text-3xl font-headline font-bold text-white mb-8 uppercase">Start Bulk Order Protocol</h2>
+            <p class="text-on-surface-variant mb-8 max-w-xl mx-auto">Minimum order quantities apply. Contact our apparel division for a detailed quotation and fabric swatches.</p>
+            <a href="contact.html" class="hidden md:inline-block inline-block bg-primary text-surface px-8 lg:px-12 py-5 font-bold uppercase tracking-wider text-sm hover:brightness-110 shadow-[0_0_20px_rgba(0,240,255,0.3)] transition-all">
+                Request Apparel Quote
+            </a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full py-16 bg-surface border-t-2 border-primary font-body text-sm leading-relaxed">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] font-headline text-on-surface-variant tracking-widest uppercase">
+            <p>© 2024 Aspire Corporation.</p>
+            <p>SYSTEM_VERSION: 2.0.0 // DESIGNED_FOR_EXCELLENCE</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { root: null, threshold: 0.1, rootMargin: "0px 0px -50px 0px" });
+            revealElements.forEach(el => revealObserver.observe(el));
+        
+            // Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    if (mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.remove('hidden');
+                        mobileMenu.classList.add('flex');
+                        mobileMenuBtn.innerHTML = '<span class="material-symbols-outlined text-3xl">close</span>';
+                    } else {
+                        mobileMenu.classList.add('hidden');
+                        mobileMenu.classList.remove('flex');
+                        mobileMenuBtn.innerHTML = '<span class="material-symbols-outlined text-3xl">menu</span>';
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

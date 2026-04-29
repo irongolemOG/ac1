@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    
+    <!-- SEO Meta Tags -->
+    <title>Industries Served | Aspire Corporation Chennai</title>
+    <meta name="description" content="Ecosystem solutions for Hotels, Hospitals, IT/ITES, Manufacturing, and Retail. Discover tailored corporate hygiene and safety strategies by Aspire Corporation.">
+    <meta name="keywords" content="Corporate hygiene for IT, Hospital safety products Chennai, Hotel hygiene solutions, Manufacturing safety gear, Retail hygiene products">
+    
+    <link rel="canonical" href="https://aspirecorp.in/industries.html">
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Roboto+Condensed:wght@300;400;700&family=Inter:wght@400;600;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00f0ff",
+                        "surface": "#0a0c10",
+                        "surface-container": "#151921",
+                        "surface-variant": "#1c222d",
+                        "outline": "#3d4b60",
+                        "on-surface": "#e2e8f0",
+                        "on-surface-variant": "#94a3b8"
+                    },
+                    borderRadius: { "DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "0px" },
+                    fontFamily: {
+                        "headline": ["JetBrains Mono", "monospace"],
+                        "body": ["Roboto Condensed", "sans-serif"],
+                        "logo": ["Inter", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer base { body { @apply bg-surface text-on-surface overflow-x-hidden; } }
+        .dashboard-grid { background-image: linear-gradient(var(--outline) 1px, transparent 1px), linear-gradient(90deg, var(--outline) 1px, transparent 1px); background-size: 40px 40px; background-color: rgba(10, 12, 16, 0.95); }
+        .technical-divider { @apply border-outline relative; }
+        .technical-divider::before, .technical-divider::after { content: ''; @apply absolute w-2 h-2 bg-primary transition-all duration-300; }
+        .technical-divider::before { @apply -top-1 -left-1; } .technical-divider::after { @apply -bottom-1 -right-1; }
+        .scanline { background: linear-gradient(to bottom, transparent 50%, rgba(0, 240, 255, 0.05) 50%); background-size: 100% 4px; }
+        .glow-text { text-shadow: 0 0 10px rgba(0, 240, 255, 0.5); }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        
+        .animated-line {
+            position: absolute;
+            background: linear-gradient(90deg, transparent, var(--primary), transparent);
+            height: 1px;
+            width: 100%;
+            top: 0;
+            left: -100%;
+            animation: lineScan 3s linear infinite;
+        }
+        @keyframes lineScan {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+    </style>
+</head>
+<body class="font-body antialiased selection:bg-primary selection:text-surface">
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 border-b border-outline bg-surface/90 backdrop-blur-md transition-all duration-300" id="navbar">
+        <div class="flex justify-between items-center max-w-[1440px] mx-auto px-6 h-16">
+            <a href="index.html" class="flex items-center gap-4 group">
+                <div class="w-8 h-8 bg-primary flex items-center justify-center group-hover:shadow-[0_0_15px_rgba(0,240,255,0.6)] transition-all">
+                    <span class="material-symbols-outlined text-surface text-xl font-bold">query_stats</span>
+                </div>
+                <div class="text-xl font-black tracking-tight text-white uppercase font-logo">
+                    Aspire <span class="text-primary">Corp</span>
+                </div>
+            </a>
+            <div class="hidden md:flex items-center space-x-1">
+                <a class="px-4 py-2 text-on-surface-variant hover:text-primary font-headline text-xs uppercase tracking-tighter transition-colors" href="index.html">Home</a>
+                <a class="px-4 py-2 text-on-surface-variant hover:text-primary font-headline text-xs uppercase tracking-tighter transition-colors" href="about.html">about</a>
+                <a class="px-4 py-2 text-on-surface-variant hover:text-primary font-headline text-xs uppercase tracking-tighter transition-colors" href="products.html">products</a>
+                <a class="px-4 py-2 text-on-surface-variant hover:text-primary font-headline text-xs uppercase tracking-tighter transition-colors" href="apparel.html">apparel</a>
+                <a class="px-4 py-2 text-primary font-headline text-xs uppercase tracking-tighter bg-primary/10 border-b-2 border-primary" href="industries.html">&nbsp;industries&nbsp;</a>
+            </div>
+            <a href="contact.html" class="hidden md:inline-block border border-primary text-primary px-5 py-1.5 text-xs font-headline uppercase tracking-widest hover:bg-primary hover:text-surface transition-all">
+                Execute_Enquiry
+            </a>
+        
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-primary p-2 focus:outline-none" aria-label="Toggle Menu">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-16 left-0 w-full bg-surface/95 backdrop-blur-md border-b border-outline flex-col font-headline text-xs uppercase tracking-widest shadow-2xl">
+            <a href="index.html" class="block px-6 py-4 text-on-surface border-b border-outline/30 hover:bg-surface-variant hover:text-primary">Home</a>
+            <a href="about.html" class="block px-6 py-4 text-on-surface border-b border-outline/30 hover:bg-surface-variant hover:text-primary">About</a>
+            <a href="products.html" class="block px-6 py-4 text-on-surface border-b border-outline/30 hover:bg-surface-variant hover:text-primary">Products</a>
+            <a href="apparel.html" class="block px-6 py-4 text-on-surface border-b border-outline/30 hover:bg-surface-variant hover:text-primary">Apparel</a>
+            <a href="industries.html" class="block px-6 py-4 text-on-surface border-b border-outline/30 hover:bg-surface-variant hover:text-primary">Industries</a>
+            <a href="contact.html" class="block px-6 py-4 text-primary bg-primary/10 border-b border-outline/30 hover:bg-primary/20">Execute_Enquiry</a>
+        </div>
+    </nav>
+
+    <main class="pt-16">
+        <!-- Hero Section -->
+        <header class="relative py-24 overflow-hidden dashboard-grid border-b border-outline text-center">
+            <div class="absolute inset-0 z-0 opacity-30 scanline"></div>
+            <div class="relative z-10 max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12">
+                <span class="inline-block px-3 py-1 mb-6 text-primary border border-primary text-[10px] font-headline tracking-[0.3em] uppercase bg-primary/5 reveal">
+                    // SECTOR_ANALYSIS
+                </span>
+                <h1 class="text-3xl md:text-5xl lg:text-6xl font-headline font-bold text-white mb-6 uppercase reveal" style="transition-delay: 100ms;">
+                    Solutions Across <span class="text-primary glow-text">Multiple Industries</span>
+                </h1>
+                <p class="text-xl text-on-surface-variant max-w-2xl mx-auto font-light italic reveal" style="transition-delay: 200ms;">
+                    Aspire Corporation supports businesses across Chennai with specialized industrial, hygiene, and workplace solutions.
+                </p>
+            </div>
+        </header>
+
+        <!-- Dynamic Navigation for Industries -->
+        <div class="bg-surface-variant border-b border-outline sticky top-16 z-40 overflow-x-auto">
+            <div class="max-w-[1440px] mx-auto px-6 flex font-headline text-[10px] tracking-widest uppercase w-max">
+                <a href="#it" class="px-6 py-4 border-r border-outline text-on-surface hover:text-primary hover:bg-surface transition-all">IT/ITES_MODULE</a>
+                <a href="#manufacturing" class="px-6 py-4 border-r border-outline text-on-surface hover:text-primary hover:bg-surface transition-all">MANUFACTURING_MODULE</a>
+                <a href="#hospitals" class="px-6 py-4 border-r border-outline text-on-surface hover:text-primary hover:bg-surface transition-all">HEALTHCARE_MODULE</a>
+                <a href="#hotels" class="px-6 py-4 border-r border-outline text-on-surface hover:text-primary hover:bg-surface transition-all">HOSPITALITY_MODULE</a>
+                <a href="#retail" class="px-6 py-4 text-on-surface hover:text-primary hover:bg-surface transition-all">RETAIL_MODULE</a>
+            </div>
+        </div>
+
+        <!-- Industry: IT / ITES -->
+        <section id="it" class="py-24 bg-surface border-b border-outline scroll-mt-24 relative overflow-hidden">
+            <div class="animated-line"></div>
+            <div class="max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12">
+                <div class="grid lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-4 reveal">
+                        <span class="material-symbols-outlined text-6xl text-primary mb-6">computer</span>
+                        <div class="font-headline text-[10px] text-primary mb-2 tracking-widest uppercase">// INDUSTRY_MODULE: 01</div>
+                        <h2 class="text-4xl font-headline font-bold text-white uppercase mb-6">IT / ITES</h2>
+                        <p class="text-on-surface-variant font-light mb-8">Focus on corporate hygiene, facility safety, and customized apparel.</p>
+                        <a href="products.html#hygiene" class="text-primary font-headline text-xs tracking-widest uppercase hover:text-white transition-colors flex items-center gap-2 group">
+                            VIEW_SUGGESTED_PRODUCTS <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </a>
+                    </div>
+                    
+                    <div class="lg:col-span-8 grid md:grid-cols-2 gap-6 reveal delay-100">
+                        <div class="p-8 border border-outline bg-surface-container relative group hover:border-primary/50 transition-all">
+                            <h3 class="text-white font-headline text-sm uppercase mb-4 flex items-center gap-2">
+                                <span class="w-1.5 h-1.5 bg-red-500 rounded-full"></span> Challenge_Vector
+                            </h3>
+                            <ul class="space-y-3 text-sm text-on-surface-variant font-light list-disc list-inside">
+                                <li>High traffic washrooms requiring constant refills</li>
+                                <li>Cross-contamination in shared cafeteria spaces</li>
+                                <li>Air quality maintenance in closed AC environments</li>
+                            </ul>
+                        </div>
+                        <div class="p-8 border border-outline bg-surface-container relative group hover:border-primary/50 transition-all">
+                            <h3 class="text-white font-headline text-sm uppercase mb-4 flex items-center gap-2">
+                                <span class="w-1.5 h-1.5 bg-primary rounded-full"></span> Solution_Matrix
+                            </h3>
+                            <ul class="space-y-3 text-sm text-on-surface-variant font-light list-disc list-inside">
+                                <li>Kimberly-Clark high-capacity roll towel dispensers</li>
+                                <li>Touchless sanitizer stations in lobbies</li>
+                                <li>Aerosol dispensing systems for odor control</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Industry: Manufacturing -->
+        <section id="manufacturing" class="py-24 bg-surface-container dashboard-grid border-b border-outline scroll-mt-24 relative overflow-hidden">
+            <div class="max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12">
+                <div class="grid lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-4 lg:order-2 reveal">
+                        <span class="material-symbols-outlined text-6xl text-primary mb-6">factory</span>
+                        <div class="font-headline text-[10px] text-primary mb-2 tracking-widest uppercase">// INDUSTRY_MODULE: 02</div>
+                        <h2 class="text-4xl font-headline font-bold text-white uppercase mb-6">Manufacturing</h2>
+                        <p class="text-on-surface-variant font-light mb-8">Focus on industrial chemicals, safety products, and anti-skid solutions.</p>
+                        <a href="products.html#safety" class="text-primary font-headline text-xs tracking-widest uppercase hover:text-white transition-colors flex items-center gap-2 group">
+                            VIEW_SUGGESTED_PRODUCTS <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </a>
+                    </div>
+                    
+                    <div class="lg:col-span-8 lg:order-1 grid md:grid-cols-2 gap-6 reveal delay-100">
+                        <div class="p-8 border border-outline bg-surface relative group hover:border-primary/50 transition-all">
+                            <h3 class="text-white font-headline text-sm uppercase mb-4 flex items-center gap-2">
+                                <span class="w-1.5 h-1.5 bg-red-500 rounded-full"></span> Challenge_Vector
+                            </h3>
+                            <ul class="space-y-3 text-sm text-on-surface-variant font-light list-disc list-inside">
+                                <li>Worker exposure to hazardous particulates</li>
+                                <li>Machinery grease and heavy oil buildup</li>
+                                <li>Slippery factory floor surfaces</li>
+                            </ul>
+                        </div>
+                        <div class="p-8 border border-outline bg-surface relative group hover:border-primary/50 transition-all">
+                            <h3 class="text-white font-headline text-sm uppercase mb-4 flex items-center gap-2">
+                                <span class="w-1.5 h-1.5 bg-primary rounded-full"></span> Solution_Matrix
+                            </h3>
+                            <ul class="space-y-3 text-sm text-on-surface-variant font-light list-disc list-inside">
+                                <li>3M respiratory and hearing protection PPE</li>
+                                <li>Deepak Fertilizers industrial degreasers</li>
+                                <li>3M Anti-skid taping on critical walkways</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Combine Hospitals & Hotels into a grid for brevity but maintain design -->
+        <section class="py-24 bg-surface border-b border-outline relative">
+            <div class="max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12">
+                <div class="grid lg:grid-cols-2 gap-12">
+                    
+                    <!-- Healthcare -->
+                    <div id="hospitals" class="p-8 border border-outline bg-surface-container hover:border-primary/50 transition-all group scroll-mt-24 reveal">
+                        <div class="flex items-center gap-4 mb-8">
+                            <span class="material-symbols-outlined text-4xl text-primary">medical_services</span>
+                            <div>
+                                <h2 class="text-2xl font-headline font-bold text-white uppercase">Healthcare</h2>
+                                <span class="text-primary font-headline tracking-[0.2em] text-[10px] uppercase">// INDUSTRY_MODULE: 03</span>
+                            </div>
+                        </div>
+                        <p class="text-on-surface-variant font-light text-sm mb-6">Focus on professional hygiene systems and operational cleanliness.</p>
+                        <div class="space-y-4">
+                            <div class="border-l-2 border-primary pl-4">
+                                <h4 class="text-white font-headline text-xs uppercase mb-1">Key Implementations</h4>
+                                <p class="text-xs text-on-surface-variant">Medical-grade sanitizers, 3M N95 masks, specialized surface disinfectants.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hospitality -->
+                    <div id="hotels" class="p-8 border border-outline bg-surface-container hover:border-primary/50 transition-all group scroll-mt-24 reveal delay-100">
+                        <div class="flex items-center gap-4 mb-8">
+                            <span class="material-symbols-outlined text-4xl text-primary">hotel</span>
+                            <div>
+                                <h2 class="text-2xl font-headline font-bold text-white uppercase">Hospitality</h2>
+                                <span class="text-primary font-headline tracking-[0.2em] text-[10px] uppercase">// INDUSTRY_MODULE: 04</span>
+                            </div>
+                        </div>
+                        <p class="text-on-surface-variant font-light text-sm mb-6">Focus on washroom hygiene, kitchen hygiene, and safety solutions.</p>
+                        <div class="space-y-4">
+                            <div class="border-l-2 border-primary pl-4">
+                                <h4 class="text-white font-headline text-xs uppercase mb-1">Key Implementations</h4>
+                                <p class="text-xs text-on-surface-variant">Premium Kimberly-Clark folded towels, 3M Nomad entrance matting, custom staff apparel.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="py-24 bg-surface-variant text-center px-6 reveal">
+            <h2 class="text-3xl font-headline font-bold text-white mb-8 uppercase">Deploy Systems in Your Sector</h2>
+            <a href="contact.html" class="hidden md:inline-block inline-block bg-primary text-surface px-8 lg:px-12 py-5 font-bold uppercase tracking-wider text-sm hover:brightness-110 shadow-[0_0_20px_rgba(0,240,255,0.3)] transition-all">
+                INITIATE_PROTOCOL
+            </a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full py-16 bg-surface border-t-2 border-primary font-body text-sm leading-relaxed">
+        <div class="max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12 pt-12 mt-12 border-t border-outline flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] font-headline text-on-surface-variant tracking-widest uppercase">
+            <p>© 2024 Aspire Corporation.</p>
+            <p>SYSTEM_VERSION: 2.0.0 // DESIGNED_FOR_EXCELLENCE</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { root: null, threshold: 0.1, rootMargin: "0px 0px -50px 0px" });
+            revealElements.forEach(el => revealObserver.observe(el));
+        
+            // Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    if (mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.remove('hidden');
+                        mobileMenu.classList.add('flex');
+                        mobileMenuBtn.innerHTML = '<span class="material-symbols-outlined text-3xl">close</span>';
+                    } else {
+                        mobileMenu.classList.add('hidden');
+                        mobileMenu.classList.remove('flex');
+                        mobileMenuBtn.innerHTML = '<span class="material-symbols-outlined text-3xl">menu</span>';
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

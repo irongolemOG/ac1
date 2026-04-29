@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    
+    <!-- SEO Meta Tags -->
+    <title>Industrial Products | Aspire Corporation Chennai</title>
+    <meta name="description" content="Explore our premium industrial catalog: Hygiene Solutions, Safety Products, Specialty Chemicals, and Corporate Apparel from 3M, Kimberly-Clark, and more.">
+    <meta name="keywords" content="Industrial products Chennai, 3M products supplier, Safety gear Chennai, Specialty chemicals, Kimberly-Clark hygiene products, Entrance matting systems">
+    
+    <link rel="canonical" href="https://aspirecorp.in/products.html">
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Roboto+Condensed:wght@300;400;700&family=Inter:wght@400;600;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00f0ff",
+                        "surface": "#0a0c10",
+                        "surface-container": "#151921",
+                        "surface-variant": "#1c222d",
+                        "outline": "#3d4b60",
+                        "on-surface": "#e2e8f0",
+                        "on-surface-variant": "#94a3b8"
+                    },
+                    borderRadius: { "DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "0px" },
+                    fontFamily: {
+                        "headline": ["JetBrains Mono", "monospace"],
+                        "body": ["Roboto Condensed", "sans-serif"],
+                        "logo": ["Inter", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer base { body { @apply bg-surface text-on-surface overflow-x-hidden; } }
+        .dashboard-grid { background-image: linear-gradient(var(--outline) 1px, transparent 1px), linear-gradient(90deg, var(--outline) 1px, transparent 1px); background-size: 40px 40px; background-color: rgba(10, 12, 16, 0.95); }
+        .technical-divider { @apply border-outline relative; }
+        .technical-divider::before, .technical-divider::after { content: ''; @apply absolute w-2 h-2 bg-primary transition-all duration-300; }
+        .technical-divider::before { @apply -top-1 -left-1; } .technical-divider::after { @apply -bottom-1 -right-1; }
+        .scanline { background: linear-gradient(to bottom, transparent 50%, rgba(0, 240, 255, 0.05) 50%); background-size: 100% 4px; }
+        .glow-text { text-shadow: 0 0 10px rgba(0, 240, 255, 0.5); }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="font-body antialiased selection:bg-primary selection:text-surface">
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 border-b border-outline bg-surface/90 backdrop-blur-md transition-all duration-300" id="navbar">
+        <div class="flex justify-between items-center max-w-[1440px] mx-auto px-6 h-16">
+            <a href="index.html" class="flex items-center gap-4 group">
+                <div class="w-8 h-8 bg-primary flex items-center justify-center group-hover:shadow-[0_0_15px_rgba(0,240,255,0.6)] transition-all">
+                    <span class="material-symbols-outlined text-surface text-xl font-bold">query_stats</span>
+                </div>
+                <div class="text-xl font-black tracking-tight text-white uppercase font-logo">
+                    Aspire <span class="text-primary">Corp</span>
+                </div>
+            </a>
+            <div class="hidden md:flex items-center space-x-1">
+                <a class="px-4 py-2 text-on-surface-variant hover:text-primary font-headline text-xs uppercase tracking-tighter transition-colors" href="index.html">Home</a>
+                <a class="px-4 py-2 text-on-surface-variant hover:text-primary font-headline text-xs uppercase tracking-tighter transition-colors" href="about.html">about</a>
+                <a class="px-4 py-2 text-primary font-headline text-xs uppercase tracking-tighter bg-primary/10 border-b-2 border-primary" href="products.html">&nbsp;products&nbsp;</a>
+                <a class="px-4 py-2 text-on-surface-variant hover:text-primary font-headline text-xs uppercase tracking-tighter transition-colors" href="apparel.html">apparel</a>
+                <a class="px-4 py-2 text-on-surface-variant hover:text-primary font-headline text-xs uppercase tracking-tighter transition-colors" href="industries.html">industries</a>
+            </div>
+            <a href="contact.html" class="hidden md:inline-block border border-primary text-primary px-5 py-1.5 text-xs font-headline uppercase tracking-widest hover:bg-primary hover:text-surface transition-all">
+                Execute_Enquiry
+            </a>
+        
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-primary p-2 focus:outline-none" aria-label="Toggle Menu">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-16 left-0 w-full bg-surface/95 backdrop-blur-md border-b border-outline flex-col font-headline text-xs uppercase tracking-widest shadow-2xl">
+            <a href="index.html" class="block px-6 py-4 text-on-surface border-b border-outline/30 hover:bg-surface-variant hover:text-primary">Home</a>
+            <a href="about.html" class="block px-6 py-4 text-on-surface border-b border-outline/30 hover:bg-surface-variant hover:text-primary">About</a>
+            <a href="products.html" class="block px-6 py-4 text-on-surface border-b border-outline/30 hover:bg-surface-variant hover:text-primary">Products</a>
+            <a href="apparel.html" class="block px-6 py-4 text-on-surface border-b border-outline/30 hover:bg-surface-variant hover:text-primary">Apparel</a>
+            <a href="industries.html" class="block px-6 py-4 text-on-surface border-b border-outline/30 hover:bg-surface-variant hover:text-primary">Industries</a>
+            <a href="contact.html" class="block px-6 py-4 text-primary bg-primary/10 border-b border-outline/30 hover:bg-primary/20">Execute_Enquiry</a>
+        </div>
+    </nav>
+
+    <main class="pt-16">
+        <!-- Hero Section -->
+        <header class="relative py-24 overflow-hidden dashboard-grid border-b border-outline">
+            <div class="absolute inset-0 z-0 opacity-30 scanline"></div>
+            <div class="relative z-10 max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12">
+                <div class="max-w-3xl">
+                    <span class="inline-block px-3 py-1 mb-6 text-primary border border-primary text-[10px] font-headline tracking-[0.3em] uppercase bg-primary/5 reveal">
+                        // PRODUCT_DATABASE
+                    </span>
+                    <h1 class="text-3xl md:text-5xl lg:text-6xl font-headline font-bold text-white mb-6 uppercase reveal" style="transition-delay: 100ms;">
+                        Industrial & Corporate <span class="text-primary glow-text">Product Solutions</span>
+                    </h1>
+                    <p class="text-xl text-on-surface-variant font-light italic reveal" style="transition-delay: 200ms;">
+                        Comprehensive hygiene, safety, chemical, and workplace solutions for Chennai’s corporate and industrial sectors.
+                    </p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Brand Anchors -->
+        <section class="bg-surface-variant py-4 border-b border-outline sticky top-16 z-40">
+            <div class="max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12 flex flex-wrap gap-6 font-headline text-[10px] tracking-widest uppercase">
+                <a href="#hygiene" class="text-on-surface hover:text-primary transition-colors">Hygiene_Systems</a>
+                <a href="#safety" class="text-on-surface hover:text-primary transition-colors">Safety_Gear</a>
+                <a href="#chemicals" class="text-on-surface hover:text-primary transition-colors">Specialty_Chemicals</a>
+                <a href="#matting" class="text-on-surface hover:text-primary transition-colors">Matting_Systems</a>
+            </div>
+        </section>
+
+        <!-- Category: Hygiene Solutions -->
+        <section id="hygiene" class="py-24 bg-surface border-b border-outline scroll-mt-24">
+            <div class="max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12">
+                <div class="flex items-center gap-4 mb-12 reveal">
+                    <span class="material-symbols-outlined text-4xl text-primary">sanitizer</span>
+                    <div>
+                        <h2 class="text-3xl font-headline font-bold text-white uppercase">Hygiene Solutions</h2>
+                        <span class="text-primary font-headline tracking-[0.2em] text-[10px] uppercase">// AUTHORIZED_NETWORK: KIMBERLY-CLARK</span>
+                    </div>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="border border-outline bg-surface-container group hover:border-primary transition-all reveal">
+                        <div class="h-48 border-b border-outline overflow-hidden relative">
+                            <div class="absolute inset-0 bg-primary/20 mix-blend-overlay z-10 opacity-0 group-hover:opacity-100 transition-all duration-500"></div>
+                            <!-- Placeholder Image: 400x300 -->
+                            <div class="w-full h-full bg-surface-variant flex items-center justify-center grayscale group-hover:grayscale-0 transition-all duration-700">
+                                <span class="material-symbols-outlined text-6xl text-outline">wash</span>
+                            </div>
+                        </div>
+                        <div class="p-6 relative">
+                            <h3 class="text-white font-headline font-bold uppercase mb-2">Washroom Dispensers</h3>
+                            <p class="text-sm text-on-surface-variant mb-4 font-light">Washroom hygiene and Kitchen hygiene solutions for corporate environments.</p>
+                            <button class="text-primary font-headline text-[10px] tracking-widest uppercase hover:text-white transition-colors flex items-center gap-2">
+                                VIEW_SPECS <span class="material-symbols-outlined text-xs">open_in_new</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="border border-outline bg-surface-container group hover:border-primary transition-all reveal delay-100">
+                        <div class="h-48 border-b border-outline overflow-hidden relative">
+                            <div class="absolute inset-0 bg-primary/20 mix-blend-overlay z-10 opacity-0 group-hover:opacity-100 transition-all duration-500"></div>
+                            <div class="w-full h-full bg-surface-variant flex items-center justify-center grayscale group-hover:grayscale-0 transition-all duration-700">
+                                <span class="material-symbols-outlined text-6xl text-outline">dry_cleaning</span>
+                            </div>
+                        </div>
+                        <div class="p-6 relative">
+                            <h3 class="text-white font-headline font-bold uppercase mb-2">Industrial Wipers</h3>
+                            <p class="text-sm text-on-surface-variant mb-4 font-light">Industrial hygiene products and professional cleaning systems.</p>
+                            <button class="text-primary font-headline text-[10px] tracking-widest uppercase hover:text-white transition-colors flex items-center gap-2">
+                                VIEW_SPECS <span class="material-symbols-outlined text-xs">open_in_new</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Category: Safety Gear -->
+        <section id="safety" class="py-24 bg-surface-container dashboard-grid border-b border-outline scroll-mt-24">
+            <div class="max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12">
+                <div class="flex items-center gap-4 mb-12 reveal">
+                    <span class="material-symbols-outlined text-4xl text-primary">engineering</span>
+                    <div>
+                        <h2 class="text-3xl font-headline font-bold text-white uppercase">Safety Gear & PPE</h2>
+                        <span class="text-primary font-headline tracking-[0.2em] text-[10px] uppercase">// AUTHORIZED_NETWORK: 3M</span>
+                    </div>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="border border-outline bg-surface group hover:border-primary transition-all reveal">
+                        <div class="h-48 border-b border-outline overflow-hidden relative">
+                            <div class="absolute inset-0 bg-primary/20 mix-blend-overlay z-10 opacity-0 group-hover:opacity-100 transition-all duration-500"></div>
+                            <div class="w-full h-full bg-surface-variant flex items-center justify-center grayscale group-hover:grayscale-0 transition-all duration-700">
+                                <span class="material-symbols-outlined text-6xl text-outline">masks</span>
+                            </div>
+                        </div>
+                        <div class="p-6 relative">
+                            <h3 class="text-white font-headline font-bold uppercase mb-2">Respiratory Protection</h3>
+                            <p class="text-sm text-on-surface-variant mb-4 font-light">Innovative workplace safety and infrastructure solutions including Anti-skid tapes.</p>
+                            <button class="text-primary font-headline text-[10px] tracking-widest uppercase hover:text-white transition-colors flex items-center gap-2">
+                                VIEW_SPECS <span class="material-symbols-outlined text-xs">open_in_new</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="border border-outline bg-surface group hover:border-primary transition-all reveal delay-100">
+                        <div class="h-48 border-b border-outline overflow-hidden relative">
+                            <div class="absolute inset-0 bg-primary/20 mix-blend-overlay z-10 opacity-0 group-hover:opacity-100 transition-all duration-500"></div>
+                            <div class="w-full h-full bg-surface-variant flex items-center justify-center grayscale group-hover:grayscale-0 transition-all duration-700">
+                                <span class="material-symbols-outlined text-6xl text-outline">visibility</span>
+                            </div>
+                        </div>
+                        <div class="p-6 relative">
+                            <h3 class="text-white font-headline font-bold uppercase mb-2">Eye Protection</h3>
+                            <p class="text-sm text-on-surface-variant mb-4 font-light">High-quality Matting solutions for corporate and industrial entrances.</p>
+                            <button class="text-primary font-headline text-[10px] tracking-widest uppercase hover:text-white transition-colors flex items-center gap-2">
+                                VIEW_SPECS <span class="material-symbols-outlined text-xs">open_in_new</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="border border-outline bg-surface group hover:border-primary transition-all reveal delay-200">
+                        <div class="h-48 border-b border-outline overflow-hidden relative">
+                            <div class="absolute inset-0 bg-primary/20 mix-blend-overlay z-10 opacity-0 group-hover:opacity-100 transition-all duration-500"></div>
+                            <div class="w-full h-full bg-surface-variant flex items-center justify-center grayscale group-hover:grayscale-0 transition-all duration-700">
+                                <span class="material-symbols-outlined text-6xl text-outline">hearing</span>
+                            </div>
+                        </div>
+                        <div class="p-6 relative">
+                            <h3 class="text-white font-headline font-bold uppercase mb-2">Hearing Conservation</h3>
+                            <p class="text-sm text-on-surface-variant mb-4 font-light">Sun control films and advanced safety installations.</p>
+                            <button class="text-primary font-headline text-[10px] tracking-widest uppercase hover:text-white transition-colors flex items-center gap-2">
+                                VIEW_SPECS <span class="material-symbols-outlined text-xs">open_in_new</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Category: Specialty Chemicals & Matting (Combined to save space) -->
+        <section id="chemicals" class="py-24 bg-surface border-b border-outline scroll-mt-24">
+            <div class="max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12">
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div class="reveal">
+                        <div class="flex items-center gap-4 mb-8">
+                            <span class="material-symbols-outlined text-4xl text-primary">science</span>
+                            <div>
+                                <h2 class="text-2xl font-headline font-bold text-white uppercase">Specialty Chemicals</h2>
+                                <span class="text-primary font-headline tracking-[0.2em] text-[10px] uppercase">// DEEPAK_FERTILIZERS</span>
+                            </div>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="p-4 border border-outline bg-surface-container hover:border-primary transition-all cursor-default">
+                                <h4 class="text-white font-headline font-bold text-sm uppercase">Industrial Solvents</h4>
+                                <p class="text-xs text-on-surface-variant mt-1">Specialty chemicals and Industrial chemical supply.</p>
+                            </div>
+                            <div class="p-4 border border-outline bg-surface-container hover:border-primary transition-all cursor-default">
+                                <h4 class="text-white font-headline font-bold text-sm uppercase">Cleaning Agents</h4>
+                                <p class="text-xs text-on-surface-variant mt-1">Exclusive IPA distribution for the Chennai region.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="matting" class="reveal scroll-mt-24" style="transition-delay: 100ms;">
+                        <div class="flex items-center gap-4 mb-8">
+                            <span class="material-symbols-outlined text-4xl text-primary">layers</span>
+                            <div>
+                                <h2 class="text-2xl font-headline font-bold text-white uppercase">Entrance Matting</h2>
+                                <span class="text-primary font-headline tracking-[0.2em] text-[10px] uppercase">// 3M_NOMAD_SYSTEMS</span>
+                            </div>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="p-4 border border-outline bg-surface-container hover:border-primary transition-all cursor-default">
+                                <h4 class="text-white font-headline font-bold text-sm uppercase">3M Nomad Dirt Trap</h4>
+                                <p class="text-xs text-on-surface-variant mt-1">Vinyl loop matting that traps and hides dirt at the entrance.</p>
+                            </div>
+                            <div class="p-4 border border-outline bg-surface-container hover:border-primary transition-all cursor-default">
+                                <h4 class="text-white font-headline font-bold text-sm uppercase">Anti-Skid Tapes</h4>
+                                <p class="text-xs text-on-surface-variant mt-1">High-friction mineral-coated tapes for stairways and ramps.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="py-24 bg-surface-variant text-center px-6 reveal">
+            <h2 class="text-3xl font-headline font-bold text-white mb-8 uppercase">Require Custom Configurations?</h2>
+            <p class="text-on-surface-variant mb-8 max-w-xl mx-auto">Our specialists can design a tailored procurement list based on your facility's exact requirements.</p>
+            <a href="contact.html" class="hidden md:inline-block inline-block bg-primary text-surface px-8 lg:px-12 py-5 font-bold uppercase tracking-wider text-sm hover:brightness-110 shadow-[0_0_20px_rgba(0,240,255,0.3)] transition-all">
+                Request Quote
+            </a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full py-16 bg-surface border-t-2 border-primary font-body text-sm leading-relaxed relative">
+        <div class="absolute top-0 left-0 w-full h-[2px] bg-primary shadow-[0_0_15px_rgba(0,240,255,0.8)]"></div>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-[1440px] mx-auto px-6 md:px-8 lg:px-12 relative z-10">
+            <div class="md:col-span-1">
+                <div class="text-xl font-black text-white uppercase font-logo mb-6">
+                    Aspire <span class="text-primary">Corp</span>
+                </div>
+                <p class="text-on-surface-variant mb-6 font-light">
+                    Professional grade industrial solutions and corporate hygiene systems since 2009.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-headline font-bold text-primary uppercase tracking-[0.2em] text-[10px] mb-8">// QUICK_LINKS</h4>
+                <ul class="space-y-4 font-headline text-xs tracking-tight">
+                    <li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2 group" href="index.html"><span class="opacity-0 group-hover:opacity-100 text-primary">></span> [ Home ]</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2 group" href="about.html"><span class="opacity-0 group-hover:opacity-100 text-primary">></span> [ About ]</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2 group" href="products.html"><span class="opacity-0 group-hover:opacity-100 text-primary">></span> [ Products ]</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-all flex items-center gap-2 group" href="industries.html"><span class="opacity-0 group-hover:opacity-100 text-primary">></span> [ Industries ]</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-headline font-bold text-primary uppercase tracking-[0.2em] text-[10px] mb-8">// LEGAL_DOCS</h4>
+                <ul class="space-y-4 font-headline text-xs tracking-tight">
+                    <li><a class="text-on-surface-variant hover:text-primary transition-all" href="#">Privacy_Policy</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-all" href="contact.html">Support_Portal</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-headline font-bold text-primary uppercase tracking-[0.2em] text-[10px] mb-8">// HQ_LOC_DATA</h4>
+                <address class="text-on-surface-variant not-italic font-light">
+                    No 15, Chetty Street<br>Kil Ayanambakkam<br>Chennai – 600095<br><br>
+                    <a href="tel:9500053079" class="text-white font-headline text-[10px] hover:text-primary block">P_PH: 9500053079</a>
+                </address>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { root: null, threshold: 0.1, rootMargin: "0px 0px -50px 0px" });
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('shadow-[0_4px_30px_rgba(0,0,0,0.5)]');
+                    navbar.classList.replace('bg-surface/90', 'bg-surface/95');
+                } else {
+                    navbar.classList.remove('shadow-[0_4px_30px_rgba(0,0,0,0.5)]');
+                    navbar.classList.replace('bg-surface/95', 'bg-surface/90');
+                }
+            });
+        
+            // Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    if (mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.remove('hidden');
+                        mobileMenu.classList.add('flex');
+                        mobileMenuBtn.innerHTML = '<span class="material-symbols-outlined text-3xl">close</span>';
+                    } else {
+                        mobileMenu.classList.add('hidden');
+                        mobileMenu.classList.remove('flex');
+                        mobileMenuBtn.innerHTML = '<span class="material-symbols-outlined text-3xl">menu</span>';
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
